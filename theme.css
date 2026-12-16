@@ -1,0 +1,27 @@
+/* theme.css — style.css ke BAAD load karein. Rang badalne hon to sirf :root ke rang badlein. */
+:root{--ivory:#fffaf7;--ink:#3b1f2d;--plum:#6a1f45;--berry:#c2447a;--rose:#ec7fa8;--gold:#d6a84f;
+--grad:linear-gradient(135deg,#f391b6,#c2447a);--glass:rgba(255,255,255,.74);--sh:0 16px 40px rgba(194,68,122,.16);--r:24px}
+body{background:radial-gradient(800px 520px at 0% -5%,#ffd6e5,transparent 60%),radial-gradient(700px 500px at 100% 10%,#fff0d6,transparent 55%),radial-gradient(600px 600px at 50% 110%,#ffe3ef,transparent 60%),var(--ivory)}
+main section>h2::after,.card>h2::after{width:96px;height:4px;background:linear-gradient(90deg,transparent,var(--gold),var(--rose),var(--gold),transparent)}
+.glass{border:1.5px solid rgba(214,168,79,.3)}
+.btn,.badge,.wab{background:var(--grad);box-shadow:0 10px 24px rgba(194,68,122,.35),inset 0 2px 0 rgba(255,255,255,.4)}
+.nav a.on,.tabbar a.on,.tabs a.on,.chip.on,.fab{background:var(--grad)}
+.nav a.on{box-shadow:0 6px 14px rgba(194,68,122,.35)}
+.logo strong{background:linear-gradient(120deg,var(--plum),var(--berry));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+body h1.big{background:linear-gradient(120deg,var(--plum),var(--berry) 70%,var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tag,.pc .bd{background:linear-gradient(135deg,#dfb45a,#b8862b)}
+.p{border-radius:26px}.p:hover{box-shadow:0 24px 48px rgba(194,68,122,.28)}
+.pic,.pc .th{background:linear-gradient(135deg,#ffe8ef,#ffc9db 60%,#f7e2bd)}
+.pr,.pc .pr{color:var(--berry)}
+.media{background:linear-gradient(135deg,#ffd0e0,#ec7fa8 55%,#c2447a)}
+footer{background:linear-gradient(135deg,#6a1f45,#3b1128)}
+.top{background:linear-gradient(120deg,#f391b6,#c2447a 60%,#6a1f45)}
+/* ===== Admin button + edit mode (editor.js ke liye) ===== */
+#adm{padding:.45rem 1rem;border-radius:99px;background:var(--plum);color:#fff;font-weight:600;font-size:.85rem;text-decoration:none;box-shadow:0 4px 12px rgba(106,31,69,.3)}
+#addfab{display:none;position:fixed;left:14px;bottom:calc(94px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;border:0;place-items:center;background:var(--grad);color:#fff;font-size:2rem;z-index:41;cursor:pointer;box-shadow:0 8px 20px rgba(194,68,122,.45)}
+body.editmode #addfab{display:grid}
+.ed-bar{display:flex;gap:.3rem;margin-top:.4rem}.ed-bar button{flex:1;border:0;border-radius:11px;padding:.4rem;font:600 .78rem Jost,sans-serif;cursor:pointer;background:#ece4ff;color:#4b2aa8}.ed-bar .del{flex:none;background:#ffe1e1;color:#b42318}
+#edm{position:fixed;inset:0;z-index:95;background:rgba(60,10,40,.5);display:grid;place-items:center;padding:1rem;overflow:auto}
+#edm .edbox{width:100%;max-width:420px;max-height:92vh;overflow:auto;padding:1.2rem;display:grid;gap:.45rem;background:#fff9f3}
+#edm input:not([type=checkbox]),#edm select{width:100%;padding:.6rem .8rem;border-radius:12px;border:1.5px solid #e6c9cf;font:inherit}
+#edm label{font-size:.85rem;margin-right:.6rem;display:inline-block}
